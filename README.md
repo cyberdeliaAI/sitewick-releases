@@ -4,6 +4,8 @@
 <p align="center"><strong>Website audits. Clear insights. Practical fixes.</strong><br>
 A desktop app that checks how a website is set up, and explains what it finds in plain language.</p>
 
+<p align="center"><strong>English</strong> · <a href="README.nl.md">Nederlands</a></p>
+
 <p align="center"><a href="#download">Download</a> · <a href="#what-it-checks">What it checks</a> · <a href="#a-look-inside">A look inside</a> · <a href="#your-scans-stay-yours">Privacy</a> · <a href="#good-to-know">Good to know</a></p>
 
 Enter the address of a page. Sitewick shows what the server sends back, what that means and what you can do about it. You do not need to be a developer to read the result, and your developer finds the evidence and examples behind it.
