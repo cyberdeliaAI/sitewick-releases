@@ -1,0 +1,72 @@
+SITEWICK LICENSE
+
+Version 1, 22 December 2026
+
+Copyright (c) 2026 Cyberdelia
+
+
+Sitewick is free to use, at home and at work. It is not open source: the
+rights in the app stay with Cyberdelia. By using Sitewick you agree to the
+rules below. They apply to every version that comes without other terms.
+
+
+1. WHAT YOU MAY DO
+
+You may install and use Sitewick free of charge, for private and for business
+use, on as many computers as you like. You may keep copies as a backup, and
+pass copies on within your own household or organization.
+
+You may use Sitewick in your work for customers and ask money for that work,
+such as a review, advice or a report.
+
+
+2. WHAT YOU MAY NOT DO
+
+You may not:
+
+- sell, rent or ask money for Sitewick itself;
+- offer Sitewick for download yourself, or make it part of another product.
+  Please link to the official page instead:
+  https://github.com/cyberdeliaAI/sitewick-releases
+  A package manager such as Homebrew may point to the download on that page;
+- change Sitewick, spread a changed version, or take the app apart, except
+  where the law gives you that right;
+- use the name or the icon in a way that suggests that something else is
+  Sitewick or comes from its maker. You may say that you use Sitewick.
+
+
+3. SCAN WITH PERMISSION
+
+Only scan websites that you own or have permission to review. You are
+responsible for the scans that you run.
+
+
+4. WHAT YOU MAKE IS YOURS
+
+Your websites, notes, scans and reports are and stay yours. You may share your
+reports and put your own name on them. This license gives Cyberdelia no rights
+to them.
+
+
+5. PARTS MADE BY OTHERS
+
+Sitewick contains parts made by others. They have their own licenses, listed
+in "THIRD-PARTY-NOTICES.txt". This license does not limit any right that those
+licenses give you.
+
+
+6. NO WARRANTY
+
+Sitewick is provided as it is, without any warranty. A scan can miss problems,
+and a good result does not prove that a website is secure. You use Sitewick at
+your own risk. Keep your own backups. As far as the law allows, Cyberdelia is
+not liable for any damage that comes from using Sitewick or from not being
+able to use it, including the loss of data. Rights that the law gives you and
+that cannot be taken away stay in place.
+
+
+7. CHANGES AND END
+
+A later version of Sitewick may come with other terms. They do not change the
+terms of a version you already have. If you break the rules of this license,
+your permission ends and you must remove Sitewick. What you made stays yours.
