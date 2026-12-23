@@ -6,7 +6,7 @@ A desktop app that checks how a website is set up, and explains what it finds in
 
 <p align="center"><strong>English</strong> · <a href="README.nl.md">Nederlands</a></p>
 
-<p align="center"><a href="#download">Download</a> · <a href="#what-it-checks">What it checks</a> · <a href="#a-look-inside">A look inside</a> · <a href="#your-scans-stay-yours">Privacy</a> · <a href="#good-to-know">Good to know</a></p>
+<p align="center"><a href="#download">Download</a> · <a href="#what-it-checks">What it checks</a> · <a href="#a-look-inside">A look inside</a> · <a href="#your-scans-stay-yours">Privacy</a> · <a href="#good-to-know">Good to know</a> · <a href="#questions-and-problems">Questions</a></p>
 
 Enter the address of a page. Sitewick shows what the server sends back, what that means and what you can do about it. You do not need to be a developer to read the result, and your developer finds the evidence and examples behind it.
 
@@ -108,6 +108,13 @@ Sitewick does not look for new versions by itself. To hear about them, choose **
 - Your websites and scans are in a folder called `app.sitewick.desktop`. On a Mac it is in `~/Library/Application Support`, on Windows in `%APPDATA%` and on Linux in `~/.local/share`. They are not encrypted. An uninstaller that removes Sitewick "with its files" or "app data" removes them too. Keep a backup, under **Settings**, if you want to keep your scans.
 - The Mac version is tested on macOS 15 and macOS 27.
 - The Windows and Linux versions passed automatic tests on Windows 11 for ARM, Windows Server, Ubuntu 22.04 and Ubuntu 24.04. The Windows version was also tried by hand on a PC with Windows 10, and worked without errors. Not tried yet: an ordinary PC with Windows 11, and the Linux version on an ordinary PC.
+
+## Questions and problems
+
+- **A question, or something that does not work?** [Open an issue](../../issues/new), in English or Dutch. You need a free GitHub account. Say which version of Sitewick and which system you use. Everyone can read it, so leave out customer names, private addresses, reports and backups.
+- **A security problem in Sitewick itself?** Do not open an issue. [Report it privately](../../security/advisories/new), so that only the maker can read it.
+
+There is no fixed time for an answer.
 
 ## License
 

@@ -6,7 +6,7 @@ Een app die nagaat hoe een website is ingesteld en in gewone taal uitlegt wat da
 
 <p align="center"><a href="README.md">English</a> · <strong>Nederlands</strong></p>
 
-<p align="center"><a href="#download">Download</a> · <a href="#wat-sitewick-controleert">Wat Sitewick controleert</a> · <a href="#een-kijkje-in-de-app">Een kijkje in de app</a> · <a href="#je-scans-blijven-van-jou">Privacy</a> · <a href="#goed-om-te-weten">Goed om te weten</a></p>
+<p align="center"><a href="#download">Download</a> · <a href="#wat-sitewick-controleert">Wat Sitewick controleert</a> · <a href="#een-kijkje-in-de-app">Een kijkje in de app</a> · <a href="#je-scans-blijven-van-jou">Privacy</a> · <a href="#goed-om-te-weten">Goed om te weten</a> · <a href="#vragen-en-problemen">Vragen</a></p>
 
 Vul het adres van een pagina in. Sitewick laat zien wat de server terugstuurt, wat dat betekent en wat je eraan kunt doen. Je hoeft geen webbouwer te zijn om het resultaat te begrijpen. Je webbouwer vindt er de gemeten gegevens en voorbeelden bij.
 
@@ -108,6 +108,13 @@ Sitewick kijkt niet zelf of er een nieuwe versie is. Wil je bericht krijgen, kie
 - Je websites en scans staan in een map met de naam `app.sitewick.desktop`. Op een Mac vind je die in `~/Library/Application Support`, op Windows in `%APPDATA%` en op Linux in `~/.local/share`. Ze zijn niet versleuteld. Laat je bij het verwijderen van Sitewick ook de bijbehorende bestanden of app-gegevens wissen, dan ben je ze kwijt. Wil je ze houden, maak dan eerst een back-up onder **Instellingen**.
 - De Mac-versie is getest op macOS 15 en macOS 27.
 - De Windows- en Linux-versies zijn automatisch getest op Windows 11 voor ARM, Windows Server, Ubuntu 22.04 en Ubuntu 24.04. De Windows-versie is ook met de hand geprobeerd op een pc met Windows 10 en werkte zonder fouten. Nog niet geprobeerd: een gewone pc met Windows 11, en de Linux-versie op een gewone pc.
+
+## Vragen en problemen
+
+- **Heb je een vraag of werkt er iets niet?** [Maak een melding](../../issues/new), in het Nederlands of Engels. Je hebt een gratis GitHub-account nodig. Zet erbij welke versie van Sitewick en welk systeem je gebruikt. Iedereen kan je melding lezen. Laat namen van klanten, besloten adressen, rapporten en back-ups dus weg.
+- **Is er een beveiligingsprobleem in Sitewick zelf?** Maak dan geen gewone melding, maar [meld het besloten](../../security/advisories/new). Dan kan alleen de maker het lezen.
+
+Er is geen vaste termijn voor een antwoord.
 
 ## Licentie
 
