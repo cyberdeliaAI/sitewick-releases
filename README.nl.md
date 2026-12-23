@@ -54,7 +54,7 @@ Scan alleen websites die van jou zijn of waarvoor je toestemming hebt.
 | Jouw computer | Bestand |
 |---|---|
 | Mac met Apple Silicon of Intel, met macOS 15 of nieuwer | `Sitewick-…-macOS.zip` |
-| Gewone pc met Windows 11 | `Sitewick-…-Windows-x64-setup.exe` |
+| Gewone pc met Windows 10 of 11 | `Sitewick-…-Windows-x64-setup.exe` |
 | Windows 11 met een ARM-processor, zoals Snapdragon | `Sitewick-…-Windows-ARM64-setup.exe` |
 | Gewone pc met Ubuntu 22.04 of 24.04 | `Sitewick-…-Linux-x64.deb` |
 | Ubuntu 24.04 met een ARM-processor | `Sitewick-…-Linux-ARM64.deb` |
@@ -107,7 +107,7 @@ Sitewick kijkt niet zelf of er een nieuwe versie is. Wil je bericht krijgen, kie
 - Een goed resultaat bewijst niet dat een website veilig is. Sitewick leest wat de server terugstuurt en probeert niet in te breken.
 - Je websites en scans staan in een map met de naam `app.sitewick.desktop`. Op een Mac vind je die in `~/Library/Application Support`, op Windows in `%APPDATA%` en op Linux in `~/.local/share`. Ze zijn niet versleuteld. Laat je bij het verwijderen van Sitewick ook de bijbehorende bestanden of app-gegevens wissen, dan ben je ze kwijt. Wil je ze houden, maak dan eerst een back-up onder **Instellingen**.
 - De Mac-versie is getest op macOS 15 en macOS 27.
-- De Windows- en Linux-versies zijn automatisch getest op Windows 11 voor ARM, Windows Server, Ubuntu 22.04 en Ubuntu 24.04. Ze zijn nog niet op een gewone pc geprobeerd, en ook niet op Windows 10.
+- De Windows- en Linux-versies zijn automatisch getest op Windows 11 voor ARM, Windows Server, Ubuntu 22.04 en Ubuntu 24.04. De Windows-versie is ook met de hand geprobeerd op een pc met Windows 10 en werkte zonder fouten. Nog niet geprobeerd: een gewone pc met Windows 11, en de Linux-versie op een gewone pc.
 
 ## Licentie
 

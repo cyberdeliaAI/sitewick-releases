@@ -54,7 +54,7 @@ Only scan websites that you own or have permission to review.
 | Your computer | File |
 |---|---|
 | Mac with Apple silicon or Intel, macOS 15 or later | `Sitewick-…-macOS.zip` |
-| Ordinary PC with Windows 11 | `Sitewick-…-Windows-x64-setup.exe` |
+| Ordinary PC with Windows 10 or 11 | `Sitewick-…-Windows-x64-setup.exe` |
 | Windows 11 on an ARM processor, such as Snapdragon | `Sitewick-…-Windows-ARM64-setup.exe` |
 | Ordinary PC with Ubuntu 22.04 or 24.04 | `Sitewick-…-Linux-x64.deb` |
 | Ubuntu 24.04 on an ARM processor | `Sitewick-…-Linux-ARM64.deb` |
@@ -107,7 +107,7 @@ Sitewick does not look for new versions by itself. To hear about them, choose **
 - A good result does not prove that a website is secure. Sitewick reads what the server sends and does not try to break in.
 - Your websites and scans are in a folder called `app.sitewick.desktop`. On a Mac it is in `~/Library/Application Support`, on Windows in `%APPDATA%` and on Linux in `~/.local/share`. They are not encrypted. An uninstaller that removes Sitewick "with its files" or "app data" removes them too. Keep a backup, under **Settings**, if you want to keep your scans.
 - The Mac version is tested on macOS 15 and macOS 27.
-- The Windows and Linux versions passed automatic tests on Windows 11 for ARM, Windows Server, Ubuntu 22.04 and Ubuntu 24.04. They have not been tried on an ordinary PC yet, and not on Windows 10.
+- The Windows and Linux versions passed automatic tests on Windows 11 for ARM, Windows Server, Ubuntu 22.04 and Ubuntu 24.04. The Windows version was also tried by hand on a PC with Windows 10, and worked without errors. Not tried yet: an ordinary PC with Windows 11, and the Linux version on an ordinary PC.
 
 ## License
 
