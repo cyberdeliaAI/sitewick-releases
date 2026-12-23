@@ -49,29 +49,68 @@ Only scan websites that you own or have permission to review.
 
 ## Download
 
-You need a Mac with Apple silicon or Intel, and macOS 15 or later.
+**[Download the newest version](../../releases/latest)** and choose the file for your computer:
 
-**[Download the newest version](../../releases/latest)**
+| Your computer | File |
+|---|---|
+| Mac with Apple silicon or Intel, macOS 15 or later | `Sitewick-…-macOS.zip` |
+| Ordinary PC with Windows 11 | `Sitewick-…-Windows-x64-setup.exe` |
+| Windows 11 on an ARM processor, such as Snapdragon | `Sitewick-…-Windows-ARM64-setup.exe` |
+| Ordinary PC with Ubuntu 22.04 or 24.04 | `Sitewick-…-Linux-x64.deb` |
+| Ubuntu 24.04 on an ARM processor | `Sitewick-…-Linux-ARM64.deb` |
 
-1. Open [Releases](../../releases) and download `Sitewick-…-macOS.zip` of the newest version.
-2. Open the ZIP and move *Sitewick* to your *Applications* folder.
-3. Open Sitewick and enter an address. The guide is in the app, under **Help**.
+The guide is in the app, under **Help**.
 
-Every version published here is signed with a Developer ID and checked by Apple.
+### On a Mac
+
+Open the ZIP and move *Sitewick* to your *Applications* folder. Every Mac version published here is signed with a Developer ID and checked by Apple.
+
+### On Windows
+
+The Windows version is **not signed**, so Windows cannot tell you who made it. It shows a warning when you open the file. First check that you have the file from this page. Open PowerShell in the folder with your download and enter:
+
+```powershell
+Get-FileHash .\Sitewick-*-setup.exe
+```
+
+Compare the result with the SHA-256 on the release page. Capital letters make no difference.
+
+- **The same?** Open the file. If Windows says that it protected your PC, choose **More info** and then **Run anyway**.
+- **Different?** Delete the file and do not open it.
+
+Some computers with Windows 11 use Smart App Control. It can block Sitewick completely, and [Windows allows no exception for a single app](https://support.microsoft.com/en-us/windows/security/threat-malware-protection/smart-app-control-frequently-asked-questions). Leave that protection on. Sitewick then does not work on that computer.
+
+Sitewick needs Microsoft WebView2, which is part of Windows 11. If it is missing, the setup program downloads it from Microsoft.
+
+### On Linux
+
+Open a terminal in the folder with your download and compare the SHA-256 with the one on the release page:
+
+```bash
+sha256sum Sitewick-*.deb
+```
+
+Is it the same? Then install the file. If not, delete it.
+
+```bash
+sudo apt install ./Sitewick-*.deb
+```
+
+Then open Sitewick from your applications. The Linux version is not signed either.
 
 ### Updates
 
-Sitewick does not look for new versions by itself. To hear about them, choose **Watch → Custom → Releases** at the top of this page. To update, quit Sitewick and move the new version over the old one. Your websites and scans stay.
+Sitewick does not look for new versions by itself. To hear about them, choose **Watch → Custom → Releases** at the top of this page. To update, quit Sitewick first. On a Mac, move the new version over the old one. On Windows and Linux, install the new file. Your websites and scans stay.
 
 ## Good to know
 
 - A good result does not prove that a website is secure. Sitewick reads what the server sends and does not try to break in.
-- Your websites and scans are in `~/Library/Application Support/app.sitewick.desktop`. They are not encrypted. An uninstaller that removes Sitewick "with its files" removes them too. Keep a backup, under **Settings**, if you want to keep your scans.
-- This page has a version for the Mac only.
-- It is tested on macOS 15 and macOS 27.
+- Your websites and scans are in a folder called `app.sitewick.desktop`. On a Mac it is in `~/Library/Application Support`, on Windows in `%APPDATA%` and on Linux in `~/.local/share`. They are not encrypted. An uninstaller that removes Sitewick "with its files" or "app data" removes them too. Keep a backup, under **Settings**, if you want to keep your scans.
+- The Mac version is tested on macOS 15 and macOS 27.
+- The Windows and Linux versions passed automatic tests on Windows 11 for ARM, Windows Server, Ubuntu 22.04 and Ubuntu 24.04. They have not been tried on an ordinary PC yet, and not on Windows 10.
 
 ## License
 
 Sitewick is free to use, at home and at work, also for paid work for customers. It is not open source, and this page holds the downloads, not the source code. [License.txt](License.txt) tells what you may and may not do. The reports you make are yours.
 
-Sitewick contains parts made by others. [Third-Party Notices.txt](<Third-Party Notices.txt>) names them, with their licenses. You can read both in the app, under **Help → License**.
+Sitewick contains parts made by others. [Third-Party Notices.txt](<Third-Party Notices.txt>) names them, with their licenses. You can read both in the app, under **Help → License**. The Windows and Linux versions contain a few more parts, listed in [Package Notices.txt](<Package Notices.txt>).
